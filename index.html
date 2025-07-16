@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+
+  <body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+      <div class="container">
+        <a class="navbar-brand" href="#home">Vladimir Ghimpau</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#resume">Resume</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <h1 class="display-4 fw-bold mb-4">Hi, I'm Vladimir</h1>
+              <p class="lead mb-4">
+                A passionate Software Engineer with a focus on embedded systems
+                and real-time applications. I create innovative solutions that
+                bridge technology and user experience.
+              </p>
+              <div class="d-flex gap-3">
+                <a href="#projects" class="btn btn-primary btn-lg"
+                  >View My Work</a
+                >
+                <a href="#contact" class="btn btn-outline-light btn-lg"
+                  >Get In Touch</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <img
+              src="./profile_picture.png"
+              alt="Profile"
+              class="profile-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center mb-5">
+            <h2 class="section-title animate-on-scroll">About Me</h2>
+          </div>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-6 animate-on-scroll">
+            <p class="lead">
+              I am a second-year student at Politehnica Timișoara, in the
+              Faculty of Automatică și Calculatoare, section CTI-RO. I describe
+              myself as an active, hardworking, and sociable person, looking for
+              new teams to share ideas and gain new information. My main goal is
+              to learn new concepts in Computer Science, practice, and improve
+              the skills I have learned so far.
+            </p>
+          </div>
+          <div class="col-lg-6 animate-on-scroll">
+            <div class="row">
+              <div class="col-md-6">
+                <h5>Interests</h5>
+                <ul class="list-unstyled">
+                  <li><i class="fa fa-laptop"></i> Embedded Development</li>
+                  <li><i class="fas fa-code"></i> Web Development</li>
+                  <li><i class="fa-solid fa-person-skiing"></i> Skiing</li>
+                  <li><i class="fa-solid fa-person-running"></i> Running</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <h5>Skills</h5>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between">
+                    <span>Embedded C Programming</span>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between">
+                    <span>Object-Oriented Programming</span>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between">
+                    <span>Front-End Web Development</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center mb-5">
+            <h2 class="section-title animate-on-scroll">Resume</h2>
+            <p class="lead animate-on-scroll">
+              My professional journey and qualifications
+            </p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-6 animate-on-scroll">
+            <div class="card mb-4">
+              <div class="card-header text-white work-experience-header">
+                <h4 class="mb-0">Work Experience</h4>
+              </div>
+              <div class="card-body">
+                <div class="mb-4">
+                  <h5 class="work-title">
+                    Liga AC Labs - Smart Parking Systems
+                  </h5>
+                  <p class="text-muted">
+                    Magna Electronics Romania • April 2025 - June 2025
+                  </p>
+                  <p>
+                    I took part in a hands-on laboratory project focused on
+                    developing an intelligent parking access system based on
+                    image processing and embedded control. Key activities
+                    included:
+                  </p>
+                  <ul>
+                    <li>
+                      Gaining familiarity with automotive concepts related to
+                      image processing, motor control, and LCD interfacing
+                    </li>
+                    <li>Developing image processing algorithms using Python</li>
+                    <li>
+                      Programming in Embedded C for controlling motors and
+                      displaying information on an LCD using Arduino
+                    </li>
+                    <li>
+                      Integrating sensors and actuators into an embedded system
+                    </li>
+                    <li>
+                      Working with databases to manage access events and user
+                      information
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 animate-on-scroll">
+            <div class="card mb-4">
+              <div class="card-header text-white education-header">
+                <h4 class="mb-0">Education</h4>
+              </div>
+              <div class="card-body">
+                <div class="mb-4">
+                  <h5 class="education-title">
+                    Computer and Information Technology
+                  </h5>
+                  <p class="text-muted">
+                    Universitatea Politehnica Timișoara • 24/09/2023 - Current
+                  </p>
+                </div>
+                <div class="mb-4">
+                  <h5 class="education-title">
+                    Mathematics and Computer Science
+                  </h5>
+                  <p class="text-muted">
+                    Colegiul Național Bănățean • 09/2019 - 06/2023
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="text-center">
+              <a
+                href="https://vladimirtm.github.io/Resume/"
+                class="btn btn-primary btn-lg"
+              >
+                <i class="fas fa-download me-2"></i>View Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center mb-5">
+            <h2 class="section-title animate-on-scroll">Projects</h2>
+            <p class="lead animate-on-scroll">
+              A showcase of my recent work and achievements
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4 animate-on-scroll">
+            <div class="card project-card">
+              <div class="card-body">
+                <h5 class="card-title">!Shazam on FPGA</h5>
+                <p class="card-text">
+                  Two of my colleagues and I decided to do a project for one of
+                  our courses, Digital Logic. We created a song recognizer,
+                  based on Shazam, that can identify songs and store them in a
+                  database. We enhanced our knowledge of FPGA development and
+                  circuit logic design.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">Verilog, Python</small>
+                  <a
+                    href="https://github.com/VladimirTM/ShazamFPGA.git"
+                    class="btn btn-sm btn-primary btn-outline-primary"
+                    >Link</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4 animate-on-scroll">
+            <div class="card project-card">
+              <div class="card-body">
+                <h5 class="card-title">DSPLabs</h5>
+                <p class="card-text">
+                  My colleague and I decided to undertake an embedded project at
+                  DSPLabs. We successfully developed a driver for the MPU6050
+                  sensor using microcontrollers such as the LPC2148 and LPC2294.
+                  We co-authored an article that is currently under peer review.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">C</small>
+                  <a
+                    href="https://github.com/VladimirTM/ProiectDSPLabs.git"
+                    class="btn btn-sm btn-primary btn-outline-primary"
+                    >Link</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4 animate-on-scroll">
+            <div class="card project-card">
+              <div class="card-body">
+                <h5 class="card-title">Certification Project</h5>
+                <p class="card-text">
+                  For my Certification Project, I presented my work during the
+                  FTC 2021-2022 competition. I served as the leader of the
+                  software team and was responsible for programming the robot.
+                  During this period, I learned OOP in Java and how to
+                  synchronize hardware with software.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">Java</small>
+                  <a
+                    href="https://github.com/VladimirTM/Program-Atestat-Ghimpau-Mihai-Vladimir.git"
+                    class="btn btn-sm btn-primary btn-outline-primary"
+                    >Link</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center mb-5">
+            <h2 class="section-title animate-on-scroll">Get In Touch</h2>
+            <p class="lead animate-on-scroll">
+              Let's discuss how we can work together
+            </p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="contact-form animate-on-scroll">
+              <form>
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="Your Email"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Subject"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+                <div class="text-center">
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    Send Message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-lg-12 text-center">
+            <p class="lead mb-3">Or connect with me on social media</p>
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/mihai-vladimir-ghimpau-2062a9317"
+                title="LinkedIn"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/VladimirTM" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="#contact" title="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center">
+            <p class="mb-0">
+              &copy; 2025 Ghimpau Mihai-Vladimir. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
