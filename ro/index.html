@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vladimir Ghimpău, hardware și software</title>
+  <meta name="description" content="Student în anul 4 la CTI în Timișoara și Web Software Engineer intern la Nokia. Proiecte de la Verilog până la web.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://vladimirtm.github.io/Personal-Website/ro/">
+  <link rel="alternate" hreflang="en" href="https://vladimirtm.github.io/Personal-Website/">
+  <link rel="alternate" hreflang="ro" href="https://vladimirtm.github.io/Personal-Website/ro/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vladimirtm.github.io/Personal-Website/ro/">
+  <meta property="og:title" content="Vladimir Ghimpău, hardware și software">
+  <meta property="og:description" content="De la porți logice la browser.">
+  <meta property="og:image" content="https://vladimirtm.github.io/Personal-Website/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="../styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="bar"><div class="top">
+    <a class="name" href="#">Vladimir Ghimpău</a>
+    <nav aria-label="Principal"><a href="#apps">Proiecte</a><a href="#experience">Experiență</a><a href="#about">Despre</a><a href="#contact">Contact</a><a href="../" hreflang="en" lang="en">English</a></nav>
+  </div></header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>De la porți logice la browser.</h1>
+        <p class="intro">Sunt Vladimir, student în anul 4 la Calculatoare și Tehnologia Informației, Politehnica Timișoara, și Web Software Engineer intern la Nokia.</p>
+        <ul class="wins">
+          <li><a href="https://github.com/VladimirTM/MedHaven">Locul 2 la UniHack 2026</a></li>
+          <li><a href="https://www.techscience.com/cmc/v85n2/63847">Articol în colaborare, 2025</a></li>
+        </ul>
+      </div>
+      <nav class="stack" aria-label="Proiecte pe straturi">
+        <a class="apps" href="#apps"><b>Aplicații</b><span>MedHaven, EcoMeal, Smart Shopping</span></a>
+        <a class="firmware" href="#firmware"><b>Firmware și sisteme</b><span>STM32, drivere ARM, UNIX</span></a>
+        <a class="logic" href="#logic"><b>Logică digitală</b><span>CPU pe 16 biți, FPGA</span></a>
+      </nav>
+    </div>
+
+    <section class="layer apps" id="apps" aria-labelledby="apps-t">
+      <div class="head"><h2 id="apps-t">Aplicații</h2><p>Ce folosesc oamenii.</p></div>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/VladimirTM/MedHaven">MedHaven</a></h3>
+          <p>Ajută familiile să urmărească medicamentele unei rude în vârstă și să observe din timp interacțiunile periculoase. Locul 2 la UniHack 2026, realizat cu Mihnea-Florin Remețan.</p>
+          <p class="tech">Swift, Python, FastAPI</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/Netrom-Eco-Meal">EcoMeal</a></h3>
+          <p>Comercianții vând la reducere mâncarea rămasă, cu stoc în timp real, plată online și ridicare pe bază de cod QR.</p>
+          <p class="tech">C#, ASP.NET Core, React, TypeScript</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/Netrom-Smart-Shopping-Assistant">Smart Shopping Assistant</a></h3>
+          <p>Un magazin online cu căutare semantică, analiza coșului și un agent de cumpărături care respectă un buget.</p>
+          <p class="tech">ASP.NET Core, PostgreSQL, React, OpenAI</p>
+        </li>
+      </ul>
+    </section>
+    <section class="layer firmware" id="firmware" aria-labelledby="firmware-t">
+      <div class="head"><h2 id="firmware-t">Firmware și sisteme</h2><p>Unde contează timpii și procesele.</p></div>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/VladimirTM/Parsecs_RT">Parsecs_RT</a></h3>
+          <p>O stivă I2C pe niveluri pe trei plăci STM32F407, portată de pe SPI, cu hot-plug pentru slave.</p>
+          <p class="tech">C, FreeRTOS, STM32</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/ProiectDSPLabs">Driver MPU6050</a></h3>
+          <p>Un driver în timp real pentru LPC2148 și LPC2294, cu un articol în colaborare în <a href="https://www.techscience.com/cmc/v85n2/63847">Computers, Materials &amp; Continua (2025)</a>.</p>
+          <p class="tech">C, ARM</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/TreasureHunt">Treasure Hunt Manager</a></h3>
+          <p>Un proiect la Sisteme de Operare bazat pe procese, pipe-uri, semnale și fișiere binare.</p>
+          <p class="tech">C, Shell</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/Program-Atestat-Ghimpau-Mihai-Vladimir">Robot FTC</a></h3>
+          <p>Am condus echipa de software în sezonul 2021–2022 și am programat robotul.</p>
+          <p class="tech">Java</p>
+        </li>
+      </ul>
+    </section>
+    <section class="layer logic" id="logic" aria-labelledby="logic-t">
+      <div class="head"><h2 id="logic-t">Logică digitală</h2><p>Circuite descrise în Verilog.</p></div>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/VladimirTM/IAS-Overclockers-SoC">CPU pe 16 biți</a></h3>
+          <p>Un procesor Von Neumann cu 56 de instrucțiuni, un asamblor în Python și o instrucțiune de minare inspirată din SHA-256.</p>
+          <p class="tech">Verilog, Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/VladimirTM/ShazamFPGA">Shazam pe FPGA</a></h3>
+          <p>Un sistem de recunoaștere a melodiilor, făcut cu doi colegi la cursul de Logică Digitală.</p>
+          <p class="tech">Verilog, Python</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="plain" id="experience">
+      <h2>Experiență</h2>
+      <ol class="timeline">
+<li><p class="when">oct. 2025 – prezent</p><div><h3>Web Software Engineer intern</h3><p><strong>Nokia.</strong> Part-time, hibrid, în Timișoara.</p></div></li>
+<li><p class="when">iun. – iul. 2026</p><div><h3>Summer Camp, EcoMeal</h3><p><strong>NetRom Software.</strong> Un program practic de .NET în care am construit EcoMeal.</p></div></li>
+<li><p class="when">apr. – iun. 2026</p><div><h3>Liga AC Labs, Smart Shopping Assistant</h3><p><strong>NetRom Software.</strong> O platformă full-stack de e-commerce cu funcții AI.</p></div></li>
+<li><p class="when">apr. – iun. 2025</p><div><h3>Liga AC Labs, Smart Parking Systems</h3><p><strong>Magna.</strong> Procesare de imagini în Python și Embedded C pe Arduino pentru motoare și LCD.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="plain" id="about">
+      <h2>Despre mine</h2>
+      <div class="about">
+        <img src="../profile_picture.png" alt="Portretul lui Vladimir Ghimpău">
+        <div>
+          <p>Sunt activ, muncitor și sociabil și îmi place să cunosc echipe noi cu care să schimb idei. Când nu sunt la tastatură, schiez și alerg.</p>
+          <h3>Studii</h3>
+          <p>Universitatea Politehnica Timișoara, Calculatoare și Tehnologia Informației (2023 – prezent)</p>
+          <p>Colegiul Național Bănățean, Matematică-Informatică (2019 – 2023)</p>
+          <h3>Altele</h3>
+          <p>Engleză C1 (Cambridge Advanced), franceză B1, certificare Oracle Database Design.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Hai să vorbim</h2>
+    <p><a href="mailto:vladimirghimpau@gmail.com">vladimirghimpau@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/mihai-vladimir-ghimpau-2062a9317">LinkedIn</a> <a href="https://github.com/VladimirTM">GitHub</a></p>
+  </footer>
+</body>
+</html>
